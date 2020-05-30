@@ -1,5 +1,6 @@
 # PROTOTYPE
 ## The link in app is: [PROTOTYPE](https://cs4550-20su1-team2-jobigger.herokuapp.com/PROTOTYPE)
+- wiki would be displayed near search bar for user's reference
 ### API: [Azuna](https://developer.adzuna.com/docs/search)
 - Azuna
   - job search api based on job keyword and location
@@ -50,12 +51,13 @@
                     "area": [
                     "UK",
                     "North West England"
-                ]```
+                ]
+    ```
 
 
     - the summary result would be a list of brief information: company, title, and location [EXAMPLE](https://cs4550-20su1-team2-jobigger.herokuapp.com/table/jobs?keyword=software)
     - the detailed page would provide additional information like salary, description with url of /_id [EXAMPLE](https://cs4550-20su1-team2-jobigger.herokuapp.com/detail/1533798912)
-    - 
+    - CHECK EXAMPLE LINK ABOVE FOR DETAILED INFORMATION
 
 
                 
